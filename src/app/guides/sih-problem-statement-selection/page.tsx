@@ -25,60 +25,27 @@ export const metadata: Metadata = {
 export default function ProblemStatementSelectionPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: "How to Choose Problem Statement in SIH: Step-by-Step Guide",
-        description:
-          "Strategic guide on how to choose problem statement in SIH using domain feasibility scoring and competitor saturation analysis.",
-        url: "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
-        datePublished: "2026-01-15T00:00:00Z",
-        dateModified: "2026-10-09T00:00:00Z",
-        author: {
-          "@type": "EducationalOrganization",
-          name: "SIH Guide India",
-        },
-      },
-      {
-        "@type": "HowTo",
-        name: "How to Choose Problem Statement in SIH",
-        description:
-          "5-step framework to evaluate, filter, and lock a high-win-rate Smart India Hackathon problem statement.",
-        totalTime: "P3D",
-        step: [
-          {
-            "@type": "HowToStep",
-            position: 1,
-            name: "Download and Aggregate Official PS Repository",
-            text: "Export the full list of problem statements from the official portal and categorize them by technical theme (Software vs Hardware, Ministry domain).",
-          },
-          {
-            "@type": "HowToStep",
-            position: 2,
-            name: "Eliminate Over-Saturated Generic Themes",
-            text: "Filter out generic chatbot and student attendance trackers which attract 500+ competing teams and offer minimal jury differentiation.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 3,
-            name: "Audit 36-Hour MVP Feasibility",
-            text: "Determine if external datasets, government APIs, or specialized hardware sensors required by the ministry are accessible within 36 hours.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 4,
-            name: "Map Internal Squad Skill Coverage",
-            text: "Ensure at least 2 members have working experience in the exact backend and UI stack required before locking the selection.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 5,
-            name: "Draft 1-Page Feasibility Matrix for College SPOC",
-            text: "Present the top 3 shortlisted PS IDs with novelty scores to your college Single Point of Contact (SPOC) to avoid campus-level duplicate submissions.",
-          },
-        ],
-      },
-    ],
+    "@type": "Article",
+    headline: "How to Choose Problem Statement in SIH: Step-by-Step Guide",
+    description:
+      "Strategic guide on how to choose problem statement in SIH using domain feasibility scoring and competitor saturation analysis.",
+    url: "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+    datePublished: "2026-01-15T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+    },
+    author: {
+      "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
+    },
   };
 
   return (

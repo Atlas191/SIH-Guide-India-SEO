@@ -38,6 +38,14 @@ export default function BlogIndexPage() {
 
   const articles = [
     {
+      title: "SIH Problem Statements List: The Definitive Analysis and Tactical Playbook",
+      excerpt: "Deep-dive analysis of ministry categories, official AICTE portal registration guidelines, competition saturation indexing, and documentation search discoverability.",
+      slug: "/blog/sih-problem-statements-breakdown",
+      date: "Nov 2026",
+      readTime: "14 min read",
+      tag: "Deep Dive",
+    },
+    {
       title: "How to Choose Problem Statement in SIH: The 5-Filter Matrix",
       excerpt: "Why picking high-density generic AI themes ruins selection odds and how to target ministry problem codes with maximum win probability.",
       slug: "/guides/sih-problem-statement-selection",

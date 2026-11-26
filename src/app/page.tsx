@@ -13,14 +13,14 @@ import {
 import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Smart India Hackathon Preparation and Roadmaps",
+  title: "Smart India Hackathon Preparation and Strategy Roadmaps",
   description:
     "Master the Smart India Hackathon with step-by-step guides, problem statement vetting, PPT templates, tech stack roadmaps, and insider finalist tips.",
   alternates: {
     canonical: "https://sih-guide-india.vercel.app",
   },
   openGraph: {
-    title: "Smart India Hackathon Preparation and Roadmaps",
+    title: "Smart India Hackathon Preparation and Strategy Roadmaps",
     description:
       "Master the Smart India Hackathon with step-by-step guides, problem statement vetting, PPT templates, tech stack roadmaps, and insider finalist tips.",
     url: "https://sih-guide-india.vercel.app",
@@ -289,6 +289,24 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
+          </div>
+
+          {/* Featured In-Depth Editorial Callout */}
+          <div className="mt-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-amber-500/10 via-slate-900 to-slate-900 border border-amber-500/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="space-y-2 max-w-2xl">
+              <span className="text-xs font-bold text-amber-400 uppercase tracking-widest">Featured In-Depth Editorial</span>
+              <h3 className="text-xl font-bold text-white">SIH Problem Statements List: Strategy & Selection Guide</h3>
+              <p className="text-sm text-slate-300 leading-relaxed">
+                Explore our comprehensive 1,300+ word tactical playbook analyzing central ministry categories, saturation scoring, and web demo search discoverability.
+              </p>
+            </div>
+            <Link
+              href="/blog/sih-problem-statements-breakdown"
+              className="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition-all shadow-md shadow-amber-500/10 flex items-center gap-2 whitespace-nowrap"
+            >
+              <span>Read Full Breakdown</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>

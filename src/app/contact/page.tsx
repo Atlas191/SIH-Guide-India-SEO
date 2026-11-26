@@ -5,14 +5,14 @@ import JsonLd from "@/components/JsonLd";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact SIH Guide India | Mentorship and Feedback",
+  title: "Contact SIH Guide India: Mentorship & Feedback Portal",
   description:
     "Get in touch with the SIH Guide India team for college hackathon mentoring sessions, presentation deck reviews, editorial suggestions, and queries.",
   alternates: {
     canonical: "https://sih-guide-india.vercel.app/contact",
   },
   openGraph: {
-    title: "Contact SIH Guide India | Mentorship and Feedback",
+    title: "Contact SIH Guide India: Mentorship & Feedback Portal",
     description:
       "Get in touch with the SIH Guide India team for college hackathon mentoring sessions, presentation deck reviews, editorial suggestions, and queries.",
     url: "https://sih-guide-india.vercel.app/contact",

@@ -79,6 +79,11 @@ export default function Footer() {
                   Strategy Blog & Case Studies
                 </Link>
               </li>
+              <li>
+                <Link href="/blog/sih-problem-statements-breakdown" className="hover:text-amber-400 transition-colors">
+                  SIH Problem Statements List
+                </Link>
+              </li>
             </ul>
           </div>
 

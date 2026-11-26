@@ -25,16 +25,26 @@ export const metadata: Metadata = {
 export default function HackathonPrototypeStackPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "TechArticle",
+    "@type": "Article",
     headline: "The Best Tech Stack for Hackathon Prototype Development",
     description:
       "Comprehensive analysis of high-velocity fullstack technologies for 36-hour hackathon prototyping.",
     url: "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
     datePublished: "2026-02-10T00:00:00Z",
-    dateModified: "2026-10-09T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
+    },
     author: {
       "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
       name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
     },
     dependencies: "Next.js, Tailwind CSS, Supabase, FastAPI, PostgreSQL",
   };

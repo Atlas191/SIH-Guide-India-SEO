@@ -5,14 +5,14 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "How to Clear Internal College Hackathon Round",
+  title: "How to Clear Internal College Hackathon Round: Guide",
   description:
     "Discover how to clear internal college hackathon round selections with college jury presentation tactics, prototype readiness, and viva strategies.",
   alternates: {
     canonical: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
   },
   openGraph: {
-    title: "How to Clear Internal College Hackathon Round",
+    title: "How to Clear Internal College Hackathon Round: Guide",
     description:
       "Discover how to clear internal college hackathon round selections with college jury presentation tactics, prototype readiness, and viva strategies.",
     url: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
@@ -25,54 +25,27 @@ export const metadata: Metadata = {
 export default function InternalHackathonRoundPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: "How to Clear Internal College Hackathon Round: Proven Guide",
-        description:
-          "Practical strategy for engineering undergraduates on how to clear internal college hackathon round evaluations.",
-        url: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
-        datePublished: "2026-01-20T00:00:00Z",
-        dateModified: "2026-10-09T00:00:00Z",
-        author: {
-          "@type": "EducationalOrganization",
-          name: "SIH Guide India",
-        },
-      },
-      {
-        "@type": "HowTo",
-        name: "How to Clear Internal College Hackathon Round",
-        description:
-          "Step-by-step roadmap to impress college faculty judges, present live MVP prototypes, and secure an official SIH nomination.",
-        totalTime: "P7D",
-        step: [
-          {
-            "@type": "HowToStep",
-            position: 1,
-            name: "Audit College SPOC Evaluation Guidelines",
-            text: "Meet with your college Single Point of Contact (SPOC) and review the exact rubric used by appointed department heads.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 2,
-            name: "Build a Clickable Figma or Localhost Prototype",
-            text: "Teams showing a working frontend or interactive mockup consistently beat teams who rely exclusively on PowerPoint slides.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 3,
-            name: "Structure the Strict 7-Minute Pitch",
-            text: "Allocate 2 minutes to problem context, 3 minutes to architecture and live UI demo, and 2 minutes to feasibility and tech stack.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 4,
-            name: "Prepare for Faculty Cross-Questioning",
-            text: "Anticipate tough queries regarding database scalability, cost overheads, and student workload distribution.",
-          },
-        ],
-      },
-    ],
+    "@type": "Article",
+    headline: "How to Clear Internal College Hackathon Round: Proven Guide",
+    description:
+      "Practical strategy for engineering undergraduates on how to clear internal college hackathon round evaluations.",
+    url: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+    datePublished: "2026-01-20T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+    },
+    author: {
+      "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
+    },
   };
 
   return (

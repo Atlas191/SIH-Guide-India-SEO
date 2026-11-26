@@ -25,54 +25,27 @@ export const metadata: Metadata = {
 export default function BeginnerHackathonPreparationPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: "How to Prepare for Hackathon as a Beginner: 30-Day Tactical Roadmap",
-        description:
-          "Complete month-long training guide for beginner engineering students preparing for the Smart India Hackathon.",
-        url: "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
-        datePublished: "2026-02-01T00:00:00Z",
-        dateModified: "2026-10-09T00:00:00Z",
-        author: {
-          "@type": "EducationalOrganization",
-          name: "SIH Guide India",
-        },
-      },
-      {
-        "@type": "HowTo",
-        name: "How to Prepare for Hackathon as a Beginner",
-        description:
-          "A structured 4-week preparation plan to build rapid MVP engineering skills, Git mastery, and jury presentation confidence.",
-        totalTime: "P30D",
-        step: [
-          {
-            "@type": "HowToStep",
-            position: 1,
-            name: "Week 1: Git Collaboration & Branching Hygiene",
-            text: "Master collaborative Git workflows: feature branches, PR reviews, resolving merge conflicts under pressure, and GitHub issue tracking.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 2,
-            name: "Week 2: Standardize the Full-Stack Boilerplate",
-            text: "Pre-configure and rehearse scaffolding Next.js, Supabase auth, and Tailwind component libraries in under 15 minutes.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 3,
-            name: "Week 3: Run a 12-Hour Mock Hackathon Drill",
-            text: "Pick an old SIH problem statement and build a working MVP with your squad in an uninterrupted weekend simulation.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 4,
-            name: "Week 4: Deck Polish & Jury Defense Practice",
-            text: "Finalize your presentation slides, rehearse 5-minute time caps, and conduct aggressive peer Q&A grilling sessions.",
-          },
-        ],
-      },
-    ],
+    "@type": "Article",
+    headline: "How to Prepare for Hackathon as a Beginner: 30-Day Tactical Roadmap",
+    description:
+      "Complete month-long training guide for beginner engineering students preparing for the Smart India Hackathon.",
+    url: "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+    datePublished: "2026-02-01T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+    },
+    author: {
+      "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
+    },
   };
 
   const weeks = [

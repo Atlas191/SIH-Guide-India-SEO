@@ -5,14 +5,14 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Smart India Hackathon Team Roles and Squad Matrix",
+  title: "Smart India Hackathon Team Roles & 6-Member Squad Matrix",
   description:
     "Explore ideal Smart India Hackathon team roles: frontend, backend, AI/ML, pitching, and mandatory female lead representation for a winning team.",
   alternates: {
     canonical: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
   },
   openGraph: {
-    title: "Smart India Hackathon Team Roles and Squad Matrix",
+    title: "Smart India Hackathon Team Roles & 6-Member Squad Matrix",
     description:
       "Explore ideal Smart India Hackathon team roles: frontend, backend, AI/ML, pitching, and mandatory female lead representation for a winning team.",
     url: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
@@ -25,63 +25,27 @@ export const metadata: Metadata = {
 export default function HackathonTeamRolesPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: "Smart India Hackathon Team Roles & Ideal 6-Member Squad Matrix",
-        description:
-          "Tactical role distribution and responsibility matrix for 6-member Smart India Hackathon teams.",
-        url: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
-        datePublished: "2026-01-25T00:00:00Z",
-        dateModified: "2026-10-09T00:00:00Z",
-        author: {
-          "@type": "EducationalOrganization",
-          name: "SIH Guide India",
-        },
-      },
-      {
-        "@type": "ItemList",
-        name: "Recommended 6-Member SIH Squad Structure",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Role 1: Team Leader & Pitch Strategist",
-            description: "Directs team cadence, leads jury interactions, and presents value proposition.",
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Role 2: Frontend & UI/UX Specialist",
-            description: "Builds responsive client interfaces, interactive state, and intuitive workflows.",
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: "Role 3: Backend & Database Architect",
-            description: "Designs schema, REST/GraphQL endpoints, authentication, and cloud databases.",
-          },
-          {
-            "@type": "ListItem",
-            position: 4,
-            name: "Role 4: AI/ML or Domain Logic Specialist",
-            description: "Builds predictive models, data processing pipelines, or specialized algorithms.",
-          },
-          {
-            "@type": "ListItem",
-            position: 5,
-            name: "Role 5: DevOps & Integration Engineer",
-            description: "Manages containerization, CI/CD, external API proxies, and local demo backups.",
-          },
-          {
-            "@type": "ListItem",
-            position: 6,
-            name: "Role 6: QA & Technical Presentation Deck Lead",
-            description: "Tests edge cases, validates jury evaluation slides, and ensures zero broken links.",
-          },
-        ],
-      },
-    ],
+    "@type": "Article",
+    headline: "Smart India Hackathon Team Roles & Ideal 6-Member Squad Matrix",
+    description:
+      "Tactical role distribution and responsibility matrix for 6-member Smart India Hackathon teams.",
+    url: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+    datePublished: "2026-01-25T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+    },
+    author: {
+      "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
+    },
   };
 
   const squadRoles = [

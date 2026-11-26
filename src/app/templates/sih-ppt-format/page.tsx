@@ -3,16 +3,17 @@ import Link from "next/link";
 import { Clock, CheckCircle2, ArrowRight, Layout } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import AnalyticsCtaButton from "@/components/AnalyticsCtaButton";
 
 export const metadata: Metadata = {
-  title: "SIH Idea Presentation PPT Format and Slide Guide",
+  title: "SIH Idea Presentation PPT Format & Slide-by-Slide Guide",
   description:
     "Official-aligned SIH idea presentation PPT format breakdown. Review every required slide from problem definition to architecture and USP slides.",
   alternates: {
     canonical: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
   },
   openGraph: {
-    title: "SIH Idea Presentation PPT Format and Slide Guide",
+    title: "SIH Idea Presentation PPT Format & Slide-by-Slide Guide",
     description:
       "Official-aligned SIH idea presentation PPT format breakdown. Review every required slide from problem definition to architecture and USP slides.",
     url: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
@@ -25,54 +26,27 @@ export const metadata: Metadata = {
 export default function SihPptFormatPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "TechArticle",
-        headline: "SIH Idea Presentation PPT Format & Slide-by-Slide Breakdown",
-        description:
-          "Official-aligned breakdown of the 8-slide presentation deck format for the Smart India Hackathon preliminary evaluation.",
-        url: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
-        datePublished: "2026-02-05T00:00:00Z",
-        dateModified: "2026-10-09T00:00:00Z",
-        author: {
-          "@type": "EducationalOrganization",
-          name: "SIH Guide India",
-        },
-      },
-      {
-        "@type": "HowTo",
-        name: "How to Build the Winning SIH Idea Presentation PPT",
-        description:
-          "Step-by-step guide to structuring the 8 required slides for the Smart India Hackathon idea submission portal.",
-        totalTime: "PT4H",
-        step: [
-          {
-            "@type": "HowToStep",
-            position: 1,
-            name: "Slide 1: Team & Problem Statement Metadata",
-            text: "List Problem Statement Code, Ministry Name, Team Name, and College affiliation.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 2,
-            name: "Slide 2: Proposed Solution & Core Workflow",
-            text: "Summarize your high-level approach in three concise bullet points.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 3,
-            name: "Slide 3: System Architecture Diagram",
-            text: "Embed an end-to-end block diagram depicting frontend, backend API, and database layers.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 4,
-            name: "Slide 4: Novelty & Unique Selling Proposition (USP)",
-            text: "Detail what makes your solution superior to existing state-level or commercial offerings.",
-          },
-        ],
-      },
-    ],
+    "@type": "Article",
+    headline: "SIH Idea Presentation PPT Format & Slide-by-Slide Breakdown",
+    description:
+      "Official-aligned breakdown of the 8-slide presentation deck format for the Smart India Hackathon preliminary evaluation.",
+    url: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+    datePublished: "2026-02-05T00:00:00Z",
+    dateModified: "2026-11-26T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+    },
+    author: {
+      "@type": "EducationalOrganization",
+      name: "Team Forge - SIH Guide India",
+      url: "https://sih-guide-india.vercel.app/about",
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SIH Guide India",
+      url: "https://sih-guide-india.vercel.app",
+    },
   };
 
   const slides = [
@@ -189,6 +163,14 @@ export default function SihPptFormatPage() {
           <p className="mt-4 text-lg text-slate-300 leading-relaxed">
             Every year, the AICTE Innovation Cell requires college teams to submit an official presentation deck. Here is the comprehensive breakdown of the <strong>sih idea presentation ppt format</strong> to ensure maximum evaluator scoring.
           </p>
+
+          <div className="mt-6">
+            <AnalyticsCtaButton
+              label="Download Official PPT Submission Template"
+              pageSection="ppt_template_cta"
+              resourceName="sih_idea_deck_template"
+            />
+          </div>
         </header>
 
         {/* Section 1: Official Structure */}
