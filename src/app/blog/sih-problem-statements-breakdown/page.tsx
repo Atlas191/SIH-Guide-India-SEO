@@ -10,19 +10,19 @@ export const metadata: Metadata = {
   description:
     "Complete guide to analyzing the SIH problem statements list. Discover category breakdowns, ministry selection criteria, and technical evaluation methods.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/blog/sih-problem-statements-breakdown",
+    canonical: "https://sihguide.in/blog/sih-problem-statements-breakdown",
   },
   openGraph: {
     title: "SIH Problem Statements List: Strategy & Selection Guide",
     description:
       "Complete guide to analyzing the SIH problem statements list. Discover category breakdowns, ministry selection criteria, and technical evaluation methods.",
-    url: "https://sih-guide-india.vercel.app/blog/sih-problem-statements-breakdown",
+    url: "https://sihguide.in/blog/sih-problem-statements-breakdown",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
     images: [
       {
-        url: "https://sih-guide-india.vercel.app/og-sih-problem-statements.png",
+        url: "https://sihguide.in/og-sih-problem-statements.png",
         width: 1200,
         height: 630,
         alt: "SIH Problem Statements List Guide",
@@ -42,21 +42,21 @@ export default function SihProblemStatementsBreakdownPage() {
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/blog/sih-problem-statements-breakdown",
+      "@id": "https://sihguide.in/blog/sih-problem-statements-breakdown",
     },
-    image: "https://sih-guide-india.vercel.app/og-sih-problem-statements.png",
+    image: "https://sihguide.in/og-sih-problem-statements.png",
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
       logo: {
         "@type": "ImageObject",
-        url: "https://sih-guide-india.vercel.app/favicon.ico",
+        url: "https://sihguide.in/favicon.ico",
       },
     },
   };

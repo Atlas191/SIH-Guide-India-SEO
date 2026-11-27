@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Explore ideal Smart India Hackathon team roles: frontend, backend, AI/ML, pitching, and mandatory female lead representation for a winning team.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+    canonical: "https://sihguide.in/guides/hackathon-team-roles",
   },
   openGraph: {
     title: "Smart India Hackathon Team Roles & 6-Member Squad Matrix",
     description:
       "Explore ideal Smart India Hackathon team roles: frontend, backend, AI/ML, pitching, and mandatory female lead representation for a winning team.",
-    url: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+    url: "https://sihguide.in/guides/hackathon-team-roles",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -29,22 +29,22 @@ export default function HackathonTeamRolesPage() {
     headline: "Smart India Hackathon Team Roles & Ideal 6-Member Squad Matrix",
     description:
       "Tactical role distribution and responsibility matrix for 6-member Smart India Hackathon teams.",
-    url: "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+    url: "https://sihguide.in/guides/hackathon-team-roles",
     datePublished: "2026-01-25T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/guides/hackathon-team-roles",
+      "@id": "https://sihguide.in/guides/hackathon-team-roles",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 

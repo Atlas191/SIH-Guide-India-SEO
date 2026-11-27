@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Discover the best tech stack for hackathon prototype creation to build rapidly within 36 hours using Next.js, Supabase, Tailwind, and FastAPI.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
+    canonical: "https://sihguide.in/tech-stacks/hackathon-prototype-stack",
   },
   openGraph: {
     title: "Best Tech Stack for Hackathon Prototype Development",
     description:
       "Discover the best tech stack for hackathon prototype creation to build rapidly within 36 hours using Next.js, Supabase, Tailwind, and FastAPI.",
-    url: "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
+    url: "https://sihguide.in/tech-stacks/hackathon-prototype-stack",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -29,22 +29,22 @@ export default function HackathonPrototypeStackPage() {
     headline: "The Best Tech Stack for Hackathon Prototype Development",
     description:
       "Comprehensive analysis of high-velocity fullstack technologies for 36-hour hackathon prototyping.",
-    url: "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
+    url: "https://sihguide.in/tech-stacks/hackathon-prototype-stack",
     datePublished: "2026-02-10T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/tech-stacks/hackathon-prototype-stack",
+      "@id": "https://sihguide.in/tech-stacks/hackathon-prototype-stack",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
     dependencies: "Next.js, Tailwind CSS, Supabase, FastAPI, PostgreSQL",
   };

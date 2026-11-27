@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Learn how to choose problem statement in SIH with our 5-filter evaluation framework, domain feasibility scoring, and competitor saturation analysis.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+    canonical: "https://sihguide.in/guides/sih-problem-statement-selection",
   },
   openGraph: {
     title: "How to Choose Problem Statement in SIH: Step-by-Step",
     description:
       "Learn how to choose problem statement in SIH with our 5-filter evaluation framework, domain feasibility scoring, and competitor saturation analysis.",
-    url: "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+    url: "https://sihguide.in/guides/sih-problem-statement-selection",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -29,22 +29,22 @@ export default function ProblemStatementSelectionPage() {
     headline: "How to Choose Problem Statement in SIH: Step-by-Step Guide",
     description:
       "Strategic guide on how to choose problem statement in SIH using domain feasibility scoring and competitor saturation analysis.",
-    url: "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+    url: "https://sihguide.in/guides/sih-problem-statement-selection",
     datePublished: "2026-01-15T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/guides/sih-problem-statement-selection",
+      "@id": "https://sihguide.in/guides/sih-problem-statement-selection",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 

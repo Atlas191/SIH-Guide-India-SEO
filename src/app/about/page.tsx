@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Learn about SIH Guide India and Team Forge, our mission to democratize hackathon mentorship, and our engineering undergraduate finalist team credentials.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/about",
+    canonical: "https://sihguide.in/about",
   },
   openGraph: {
     title: "About SIH Guide India: Team Forge Mission & Mentors",
     description:
       "Learn about SIH Guide India and Team Forge, our mission to democratize hackathon mentorship, and our engineering undergraduate finalist team credentials.",
-    url: "https://sih-guide-india.vercel.app/about",
+    url: "https://sihguide.in/about",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "website",
@@ -29,7 +29,7 @@ export default function AboutPage() {
     mainEntity: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India - Team Forge",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
       description:
         "Open-source hackathon engineering guidance created by past Smart India Hackathon finalists known as Team Forge.",
       foundingDate: "2024",

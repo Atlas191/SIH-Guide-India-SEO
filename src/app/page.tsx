@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   description:
     "Master the Smart India Hackathon with step-by-step guides, problem statement vetting, PPT templates, tech stack roadmaps, and insider finalist tips.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app",
+    canonical: "https://sihguide.in",
   },
   openGraph: {
     title: "Smart India Hackathon Preparation and Strategy Roadmaps",
     description:
       "Master the Smart India Hackathon with step-by-step guides, problem statement vetting, PPT templates, tech stack roadmaps, and insider finalist tips.",
-    url: "https://sih-guide-india.vercel.app",
+    url: "https://sihguide.in",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "website",
@@ -36,8 +36,8 @@ export default function HomePage() {
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://sih-guide-india.vercel.app/#website",
-        url: "https://sih-guide-india.vercel.app",
+        "@id": "https://sihguide.in/#website",
+        url: "https://sihguide.in",
         name: "SIH Guide India",
         description:
           "Zero-cost educational playbook for Smart India Hackathon engineering participants.",
@@ -45,10 +45,10 @@ export default function HomePage() {
       },
       {
         "@type": "EducationalOrganization",
-        "@id": "https://sih-guide-india.vercel.app/#organization",
+        "@id": "https://sihguide.in/#organization",
         name: "SIH Guide India",
-        url: "https://sih-guide-india.vercel.app",
-        logo: "https://sih-guide-india.vercel.app/favicon.ico",
+        url: "https://sihguide.in",
+        logo: "https://sihguide.in/favicon.ico",
         description:
           "Student-led national hackathon mentorship initiative founded by past Smart India Hackathon grand finalists.",
         knowsAbout: [

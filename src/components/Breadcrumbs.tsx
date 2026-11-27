@@ -12,7 +12,7 @@ interface BreadcrumbsProps {
 }
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
-  const baseUrl = "https://sih-guide-india.vercel.app";
+  const baseUrl = "https://sihguide.in";
 
   const breadcrumbListSchema = {
     "@context": "https://schema.org",

@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Get in touch with the SIH Guide India team for college hackathon mentoring sessions, presentation deck reviews, editorial suggestions, and queries.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/contact",
+    canonical: "https://sihguide.in/contact",
   },
   openGraph: {
     title: "Contact SIH Guide India: Mentorship & Feedback Portal",
     description:
       "Get in touch with the SIH Guide India team for college hackathon mentoring sessions, presentation deck reviews, editorial suggestions, and queries.",
-    url: "https://sih-guide-india.vercel.app/contact",
+    url: "https://sihguide.in/contact",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "website",
@@ -27,13 +27,13 @@ export default function ContactPage() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     name: "Contact SIH Guide India Mentorship",
-    url: "https://sih-guide-india.vercel.app/contact",
+    url: "https://sihguide.in/contact",
     description:
       "Mentorship request and community feedback portal for engineering students participating in the Smart India Hackathon.",
     mainEntity: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 

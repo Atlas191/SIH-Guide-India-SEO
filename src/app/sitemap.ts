@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://sih-guide-india.vercel.app";
+  const baseUrl = "https://sihguide.in";
   const lastModified = new Date("2026-11-26T00:00:00.000Z");
 
   const routes: Array<{

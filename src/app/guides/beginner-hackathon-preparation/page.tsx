@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Learn how to prepare for hackathon as a beginner with our practical 30-day training roadmap, Git collaboration essentials, and MVP delivery drills.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+    canonical: "https://sihguide.in/guides/beginner-hackathon-preparation",
   },
   openGraph: {
     title: "How to Prepare for Hackathon as a Beginner: 30-Day Plan",
     description:
       "Learn how to prepare for hackathon as a beginner with our practical 30-day training roadmap, Git collaboration essentials, and MVP delivery drills.",
-    url: "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+    url: "https://sihguide.in/guides/beginner-hackathon-preparation",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -29,22 +29,22 @@ export default function BeginnerHackathonPreparationPage() {
     headline: "How to Prepare for Hackathon as a Beginner: 30-Day Tactical Roadmap",
     description:
       "Complete month-long training guide for beginner engineering students preparing for the Smart India Hackathon.",
-    url: "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+    url: "https://sihguide.in/guides/beginner-hackathon-preparation",
     datePublished: "2026-02-01T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/guides/beginner-hackathon-preparation",
+      "@id": "https://sihguide.in/guides/beginner-hackathon-preparation",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 

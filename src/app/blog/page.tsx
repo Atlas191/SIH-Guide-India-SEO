@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Read tactical articles, jury debriefs, and national hackathon war stories written by past Smart India Hackathon finalists and student mentors.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/blog",
+    canonical: "https://sihguide.in/blog",
   },
   openGraph: {
     title: "SIH Guide Blog | Hackathon Strategy and Case Studies",
     description:
       "Read tactical articles, jury debriefs, and national hackathon war stories written by past Smart India Hackathon finalists and student mentors.",
-    url: "https://sih-guide-india.vercel.app/blog",
+    url: "https://sihguide.in/blog",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "website",
@@ -27,7 +27,7 @@ export default function BlogIndexPage() {
     "@context": "https://schema.org",
     "@type": "Blog",
     name: "SIH Guide India Editorial & Tactical Insights",
-    url: "https://sih-guide-india.vercel.app/blog",
+    url: "https://sihguide.in/blog",
     description:
       "Tactical case studies, jury evaluation insights, and engineering blueprints for Smart India Hackathon participants.",
     publisher: {

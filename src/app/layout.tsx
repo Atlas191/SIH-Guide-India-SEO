@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sih-guide-india.vercel.app"),
+  metadataBase: new URL("https://sihguide.in"),
   title: {
     default: "SIH Guide India | Smart India Hackathon Roadmaps",
     template: "%s",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://sih-guide-india.vercel.app",
+    url: "https://sihguide.in",
     siteName: "SIH Guide India",
     title: "SIH Guide India | Smart India Hackathon Preparation & Roadmaps",
     description:

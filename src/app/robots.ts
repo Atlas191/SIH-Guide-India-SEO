@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/api/",
     },
-    sitemap: "https://sih-guide-india.vercel.app/sitemap.xml",
+    sitemap: "https://sihguide.in/sitemap.xml",
   };
 }

@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Discover how to clear internal college hackathon round selections with college jury presentation tactics, prototype readiness, and viva strategies.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+    canonical: "https://sihguide.in/guides/internal-hackathon-round",
   },
   openGraph: {
     title: "How to Clear Internal College Hackathon Round: Guide",
     description:
       "Discover how to clear internal college hackathon round selections with college jury presentation tactics, prototype readiness, and viva strategies.",
-    url: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+    url: "https://sihguide.in/guides/internal-hackathon-round",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -29,22 +29,22 @@ export default function InternalHackathonRoundPage() {
     headline: "How to Clear Internal College Hackathon Round: Proven Guide",
     description:
       "Practical strategy for engineering undergraduates on how to clear internal college hackathon round evaluations.",
-    url: "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+    url: "https://sihguide.in/guides/internal-hackathon-round",
     datePublished: "2026-01-20T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/guides/internal-hackathon-round",
+      "@id": "https://sihguide.in/guides/internal-hackathon-round",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 

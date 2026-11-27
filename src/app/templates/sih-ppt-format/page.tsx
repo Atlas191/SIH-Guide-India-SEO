@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Official-aligned SIH idea presentation PPT format breakdown. Review every required slide from problem definition to architecture and USP slides.",
   alternates: {
-    canonical: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+    canonical: "https://sihguide.in/templates/sih-ppt-format",
   },
   openGraph: {
     title: "SIH Idea Presentation PPT Format & Slide-by-Slide Guide",
     description:
       "Official-aligned SIH idea presentation PPT format breakdown. Review every required slide from problem definition to architecture and USP slides.",
-    url: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+    url: "https://sihguide.in/templates/sih-ppt-format",
     siteName: "SIH Guide India",
     locale: "en_IN",
     type: "article",
@@ -30,22 +30,22 @@ export default function SihPptFormatPage() {
     headline: "SIH Idea Presentation PPT Format & Slide-by-Slide Breakdown",
     description:
       "Official-aligned breakdown of the 8-slide presentation deck format for the Smart India Hackathon preliminary evaluation.",
-    url: "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+    url: "https://sihguide.in/templates/sih-ppt-format",
     datePublished: "2026-02-05T00:00:00Z",
     dateModified: "2026-11-26T00:00:00Z",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": "https://sih-guide-india.vercel.app/templates/sih-ppt-format",
+      "@id": "https://sihguide.in/templates/sih-ppt-format",
     },
     author: {
       "@type": "EducationalOrganization",
       name: "Team Forge - SIH Guide India",
-      url: "https://sih-guide-india.vercel.app/about",
+      url: "https://sihguide.in/about",
     },
     publisher: {
       "@type": "EducationalOrganization",
       name: "SIH Guide India",
-      url: "https://sih-guide-india.vercel.app",
+      url: "https://sihguide.in",
     },
   };
 
