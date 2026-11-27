@@ -292,7 +292,7 @@ async function runAudit() {
 
       // Verification & GA4 tags on every page
       const hasGsc = html.includes('name="google-site-verification"');
-      const hasGa = html.includes("googletagmanager.com/gtag/js") || html.includes("G-PLACEHOLDER1");
+      const hasGa = html.includes("googletagmanager.com/gtag/js") || html.includes("G-CZS2H2MFDL");
       if (hasGsc) {
         pass(`Google Site Verification tag present in <head>`);
       } else {
